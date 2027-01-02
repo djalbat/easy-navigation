@@ -1,7 +1,7 @@
 {
   "name": "easy-navigation",
   "author": "James Smith",
-  "version": "2.1.384",
+  "version": "2.1.385",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/easy-navigation",
   "description": "A responsive accordion and associated navigation.",
@@ -15,11 +15,11 @@
   "devDependencies": {
     "@swc/core": "1.13.20",
     "easy-with-style": "^3.0.630",
-    "esbuild": "0.11.14",
+    "esbuild": "^0.27.2",
     "lively-cli": "^3.0.3",
     "subservience": "^1.2.24",
     "sufficient": "^2.0.114",
-    "watchful-cli": "^1.7.102"
+    "watchful-cli": "^1.7.109"
   },
   "scripts": {
     "start": "node ./bin/main.js",
